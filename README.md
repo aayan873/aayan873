@@ -5,7 +5,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-Knight_2005-111827?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/aayan873)
 [![Email](https://img.shields.io/badge/Email-aayantejani1312@gmail.com-111827?style=flat-square&logo=gmail&logoColor=white)](mailto:aayantejani1312@gmail.com)
 
-Third-year CSE undergrad at **IIT Patna** (`8.80 CPI`), **ML Coordinator @ NJACK**, and **GenAI Lead @ GDG IITP**.  
+Third-year CSE undergrad at **IIT Patna** (`8.80 CPI`), **ML Coordinator @ NJACK**, and former **GenAI Lead @ GDG IITP** (Aug 2025 – Aug 2026).  
 I build edge vision pipelines, retrieval and evaluation systems, and real-time backends. Most of my best numbers came from auditing silent bugs in systems that already looked fine on paper.
 
 ---
